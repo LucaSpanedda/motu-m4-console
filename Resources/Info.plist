@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Motu M4 Console</string>
+    <key>CFBundleDisplayName</key>
+    <string>Motu M4 Console</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.lucaspanedda.motum4console</string>
+    <key>CFBundleExecutable</key>
+    <string>M4Console</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.music</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Motu M4 Console reads the M4 inputs for the meters and for test routing.</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>Motu M4 Console meters the signal every app sends to the M4 outputs. Nothing is recorded.</string>
+</dict>
+</plist>
